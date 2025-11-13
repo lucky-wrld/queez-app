@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- fontawesome icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+    <!-- swiper js -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  </head>
+  <body>
+    <header id="header">
+      <div class="container">
+        <div class="logo">
+          <h2>Quiz<span>Arena</span></h2>
+        </div>
+
+        <button class="btn" id="start_quiz">Start Quiz</button>
+      </div>
+    </header>
+
+    <div class="hero">
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- slider start -->
+          <div class="swiper-slide">
+            <div class="content">
+              <img src="images/slider-1.avif" alt="" />
+
+              <div class="container">
+                <h1>Test Your Knowledge!</h1>
+                <h4>How well do you know your stuff?</h4>
+                <p>
+                  Challenge yourself with a series of fun and engaging quiz
+                  questions. Get ready to put your brain to the test and see how
+                  much you really know!
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- slider end -->
+
+          <!-- slider start -->
+          <div class="swiper-slide">
+            <div class="content">
+              <img src="images/slider-2.avif" alt="" />
+
+              <div class="container">
+                <h1>Are You Ready to Quiz?</h1>
+                <h4>Dive into a world of questions and answers.</h4>
+                <p>
+                  Answer each question correctly to rack up your score! It's
+                  quick, it's fun, and it’s the perfect way to challenge your
+                  memory and knowledge.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- slider end -->
+
+          <!-- slider start -->
+          <div class="swiper-slide">
+            <div class="content">
+              <img src="images/slider-3.avif" alt="" />
+
+              <div class="container">
+                <h1>Score Big and Win!</h1>
+                <h4>Every answer counts!</h4>
+                <p>
+                  With each correct answer, your score grows. Keep track of your
+                  progress as you go through each level of questions. How high
+                  can you score?
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- slider end -->
+        </div>
+
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+
+    <!-- quiz -->
+    <div id="quiz-page" class="quiz">
+        <div class="quiz-inner">
+            <div class="question">
+                <h2 id="question-container"></h2>
+            </div>
+            <div id="answers-container"></div>
+
+            <!-- Buttons -->
+            <div class="but">
+                <button id="back-btn" class="btn back-btn">Back</button>
+                <button id="next-btn" class="btn" disabled>Next Question</button>
+                <button id="submit-btn" class="btn" disabled>Submit</button>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container-one">
+      <div class="container">
+        <button class="btn" id="but">
+          Click
+        </button>
+
+        <input type="text" id="inp" readonly>
+      </div>
+    </div>
+
+
+    <script>
+      const but = document.getElementById("but")
+      const inp = document.getElementById("inp")
+
+      but.addEventListener("click", ()=> {
+        updateName("Lucky", 89)
+      })
+
+
+      function updateName(name, age) {
+        inp.value = `My name is ${name}, ${age}years`
+      }
+
+      
+    
+
+    </script>
+
+    
+
+
+    
+
+    
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- swiper js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+      // swiper js stuff!
+      var swiper = new Swiper(".swiper", {
+        slidesPerView: "auto",
+        spaceBetween: 20,
+        loop: true,
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: false,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+
+    <div class="to-top">
+      <i class="fa-solid fa-chevron-up"></i>
+    </div>
+
+    <script src="quiz_data.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
